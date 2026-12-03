@@ -1,186 +1,154 @@
 [
  {
-  "store": "이마트24",
-  "title": "12월 대박각 사전예약 이벤트",
-  "period": "2026-12-02 ~ 2026-12-08",
-  "image": "https://emart24.co.kr/image/MjgxMDcz",
-  "url": "https://emart24.co.kr/event/8761",
-  "fetched_at": "2026-12-03 01:11"
+  "store": "이마트에브리데이",
+  "title": "전단기획전 e번주 전단행사 상품",
+  "period": "2026-12-03 ~ 2026-12-09",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=bKjFpmF2vyaVSccZdlrK",
+  "fetched_at": "2026-12-03 18:40"
  },
  {
-  "store": "이마트24",
-  "title": "12월 보틀오더 쿠폰 할인 모아보기!",
+  "store": "이마트에브리데이",
+  "title": "전단기획전 봉지라면 골라담아 2개 20% 할인혜택",
+  "period": "2026-12-03 ~ 2026-12-04",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=Mifukc1rdb8PclAnaBEr",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 🍖우리 가족 단백질 충전은 이마일 정육점에서🥩",
+  "period": "2026-12-03 ~ 2026-12-09",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=yhFYbvm0GkqrNXRG3u6J",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 🍺픽업 주문하면 더블혜택이 쏟아진다🍺",
+  "period": "2026-12-03 ~ 2026-12-09",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=SFwSStQwdmibCemFSzGi",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 🍈고래잇한 과일채소 페스타🥔",
+  "period": "2026-12-03 ~ 2026-12-09",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=PhuAzt8wsNiXgtTQl5be",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 🍱신선한 음식이 우리 집 앞에 그대로🍤",
+  "period": "2026-12-03 ~ 2026-12-09",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=K0hBTGmEezJYP4R5vqcR",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 🎉냉장고에 꼭 필요한 아이템들만 고래잇하게 쏙쏙🎉",
+  "period": "2026-12-03 ~ 2026-12-09",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=KNPbP4xwb7Y6ZaPfKCEH",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 🥫쟁여놓기 좋은 고래잇한 템들만 모았다🍹",
+  "period": "2026-12-03 ~ 2026-12-09",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=MTQ4O0RYzrfcgyjCUvw0",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 크리스마스 하겐다즈 케이크 2종 예약",
+  "period": "2026-12-03 ~ 2026-12-16",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=akWwSbQUojMJbq84bZuK",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 🧻우리집 필수 생활용품은 고래잇페스타🧴",
+  "period": "2026-12-03 ~ 2026-12-09",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=Jo6o8BUhiazbKkhXpsSf",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 알룰로스를 100원에 살 수 있는 절호의 찬스",
+  "period": "2026-12-03 ~ 2026-12-16",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=slLV2VRRyiFNcWL9BzoE",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 연말 홈파티 기획전",
+  "period": "2026-12-03 ~ 2026-12-23",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=ugiPE7e20jxGM2hzf4tG",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 3만원 이상 구매시 3천원 할인",
+  "period": "2026-12-03 ~ 2026-12-09",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=sk9GE9EtUMHumFLFyJvc",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 미리 구매하면 더 커지는 혜택! 이번주 사전예약",
+  "period": "2026-12-03 ~ 2026-12-09",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=FNvJDP3luxfX2k06Rfd3",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 오후 4시부터 생활용품 타임세일",
+  "period": "2026-12-03 ~ 2026-12-16",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=OvJPeAtyUzfHSx9YmEAI",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 🍊달콤한 제주 노지감귤&황금향 10% 할인",
+  "period": "2026-11-12 ~ 2026-12-31",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=UyO2529TnFE8P9auJjCk",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 무이자 최대12개월+카드할인 5% 쓱데이 특가!",
+  "period": "2026-12-01 ~ 2026-12-03",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=sDaCUBP17L6PVh4WN0Lu",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 이마트에브리데이 대전시청역점 OPEN",
+  "period": "2026-12-02 ~ 2026-12-09",
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=cGCpLFRVfWfJC4Zmmv0R",
+  "fetched_at": "2026-12-03 18:40"
+ },
+ {
+  "store": "이마트에브리데이",
+  "title": "전단기획전 이번 달 쇼핑 종결!",
   "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTk2",
-  "url": "https://emart24.co.kr/event/8746",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "12월 사전예약 카드할인 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTg5",
-  "url": "https://emart24.co.kr/event/8745",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "12월 ALL겨울 스위트 플러팅 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTc4",
-  "url": "https://emart24.co.kr/event/8744",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "12월 월간 신상 하이라이트 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTc0",
-  "url": "https://emart24.co.kr/event/8743",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "12월 보틀오더 카드할인 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTcw",
-  "url": "https://emart24.co.kr/event/8742",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "12월 옐로우 혜택 모아보기!",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTQw",
-  "url": "https://emart24.co.kr/event/8728",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "12월 매장 주류 할인 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTM2",
-  "url": "https://emart24.co.kr/event/8727",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "12월 돈아낄팁 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTMy",
-  "url": "https://emart24.co.kr/event/8726",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "12월 오늘픽업 자동발급 쿠폰 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTI4",
-  "url": "https://emart24.co.kr/event/8725",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "12월 신규 택배서비스 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTg0",
-  "url": "https://emart24.co.kr/event/8724",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "12월 QWER 샌드위치 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTE2",
-  "url": "https://emart24.co.kr/event/8722",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "12월 제휴이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTAz",
-  "url": "https://emart24.co.kr/event/8721",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "12월 앱 통합바코드 프로모션",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwODkx",
-  "url": "https://emart24.co.kr/event/8705",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "12월 유물Z 콜라보 이벤트",
-  "period": "2026-12-02 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgxMDAy",
-  "url": "https://emart24.co.kr/event/8704",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "12월 신규가입 이벤트",
-  "period": "2026-12-03 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTQz",
-  "url": "https://emart24.co.kr/event/8703",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "12월 인기 애니 피규어 사전예약 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwODYx",
-  "url": "https://emart24.co.kr/event/8702",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "[11-12월] 트렌드랩 닌텐도 이벤트",
-  "period": "2026-11-25 ~ 2026-12-21",
-  "image": "https://emart24.co.kr/image/MjgwODU3",
-  "url": "https://emart24.co.kr/event/8701",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "[11-12월] 옐로우 굿즈 스탬프 이벤트",
-  "period": "2026-11-16 ~ 2026-12-15",
-  "image": "https://emart24.co.kr/image/MjgwNjYz",
-  "url": "https://emart24.co.kr/event/8641",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "11월 김장 김치 무료택배 이벤트",
-  "period": "2026-11-10 ~ 2026-12-09",
-  "image": "https://emart24.co.kr/image/MjgwNTY4",
-  "url": "https://emart24.co.kr/event/8602",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "11월 FF신상 사전예약 이벤트",
-  "period": "2026-11-10 ~ 2026-12-09",
-  "image": "https://emart24.co.kr/image/MjgwNTU5",
-  "url": "https://emart24.co.kr/event/8601",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "[11-12월] 초판본 도서 콜라보 스탬프 이벤트",
-  "period": "2026-11-13 ~ 2026-12-12",
-  "image": "https://emart24.co.kr/image/MjgwNDMy",
-  "url": "https://emart24.co.kr/event/8562",
-  "fetched_at": "2026-12-03 01:11"
- },
- {
-  "store": "이마트24",
-  "title": "이마트24 플래그십 스토어 트렌드랩/K-FOOD 단독 판매",
-  "period": "2026-10-01 ~ 2026-10-31",
-  "image": "https://emart24.co.kr/image/MjgwMTY0",
-  "url": "https://emart24.co.kr/event/8271",
-  "fetched_at": "2026-12-03 01:11"
+  "image": null,
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=kOqR7EI2fb6mPlImAzw8",
+  "fetched_at": "2026-12-03 18:40"
  }
 ]
