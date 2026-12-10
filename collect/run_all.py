@@ -21,7 +21,7 @@ def main(only=None):
     result, report = [], {}
     for key, mod in COLLECTORS.items():
         names = {"조이텔·시월": ("조이텔", "시월모바일"), "인스모바일": ("인스모바일", "슈가모바일", "도시락모바일", "한패스모바일"),
-                 "알닷": ("모나", "U+유모바일", "찬스모바일", "아시아모바일", "토스모바일", "LG헬로모바일", "이지모바일", "웰(WELL)", "모빙", "안심모바일", "GME모바일", "마블링")}.get(key, (key,))
+                 "알닷": alac.PARTNERS}.get(key, (key,))
         if only and key not in only:
             result += [p for p in prev if p["carrier"] in names]  # 건너뛴 통신사는 이전 데이터 유지
             continue

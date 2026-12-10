@@ -10,16 +10,22 @@ SITE = "https://www.uplusmvno.com"
 # 이미 공식 사이트에서 직접 수집하는 사업자(알닷 값은 쓰지 않는다)
 OWN = {"이야기모바일", "KG모바일", "시월모바일", "스마텔", "A모바일", "인스모바일", "아이즈모바일", "슈가모바일", "티플러스", "프리티"}
 CARRIER = {"WELL": "웰(WELL)", "모빙(mobing)": "모빙", "에스원안심모바일": "안심모바일"}
+# 알닷에서 가져오는 사업자. 새 사업자를 넣을 때는 build.py CARRIER_SLUG에도 주소용 영문 이름을 등록한다.
+# 여기에 없는 사업자는 건너뛴다(알닷에 새 사업자가 생겨도 사이트 빌드가 깨지지 않도록).
+PARTNERS = ("모나", "U+유모바일", "찬스모바일", "아시아모바일", "토스모바일", "LG헬로모바일", "이지모바일", "웰(WELL)", "모빙", "안심모바일", "GME모바일", "마블링", "koro")
 
 
 def collect():
     raw = http(API, data=b"{}", headers={"Content-Type": "application/json", "Accept": "application/json", "Origin": SITE, "Referer": SITE + "/plan/plan-list"})
     rows = json.loads(raw).get("alphaChrgListOutVo") or []
-    out, seen = [], set()
+    out, seen, unknown = [], set(), set()
     for x in rows:
         carrier = html.unescape(x.get("ptnCmpyNm") or "").strip()
         carrier = CARRIER.get(carrier, carrier)
         if not carrier or carrier in OWN or x.get("mvnopPpEnprKdCd") != "MVNO" or x["mvnopPpId"] in seen:
+            continue
+        if carrier not in PARTNERS:
+            unknown.add(carrier)
             continue
         seen.add(x["mvnopPpId"])
         name = html.unescape(x.get("mvnopPpNm") or "")
@@ -47,6 +53,8 @@ def collect():
                              data_raw=data, voice_raw=call, sms_raw=sms, list_price=None, price_now=now, price_after=after,
                              discount_type=dtype, discount_months=months,
                              extra={"details": None, "label": " ".join(tags) or None, "price_note": "출처: 알닷(LG U+ 알뜰폰 허브)"}))
+    if unknown:
+        print("알닷: 등록되지 않은 사업자는 건너뜀 ->", ", ".join(sorted(unknown)))
     return out
 
 

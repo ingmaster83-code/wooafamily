@@ -25,7 +25,7 @@ CARRIER_SLUG = {"아이즈모바일": "eyes", "프리티모바일": "freet", "�
                 "인스모바일": "insmobile", "스마텔": "smartel", "이야기모바일": "eyagi", "티플러스": "tplus", "KT엠모바일": "ktm",
                 "슈가모바일": "sugar", "도시락모바일": "dosirak", "KG모바일": "kg", "한패스모바일": "hanpass",
                 "모나": "mona", "U+유모바일": "uplusyou", "찬스모바일": "chance", "아시아모바일": "asia", "토스모바일": "toss", "LG헬로모바일": "hello",
-                "이지모바일": "eg", "웰(WELL)": "well", "모빙": "mobing", "안심모바일": "s1", "GME모바일": "gme", "마블링": "marbling"}
+                "이지모바일": "eg", "웰(WELL)": "well", "모빙": "mobing", "안심모바일": "s1", "GME모바일": "gme", "마블링": "marbling", "koro": "koro"}
 NET_SLUG = {"SKT": "skt", "KT": "kt", "LGU+": "lgu"}
 LABELS = {
     "network": {"SKT": "SKT망", "KT": "KT망", "LGU+": "LG U+망"},
