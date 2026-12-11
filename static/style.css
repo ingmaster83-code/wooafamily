@@ -176,3 +176,21 @@ details{border:1px solid var(--line);border-radius:12px;padding:4px 16px;margin:
 }
 @media(max-width:520px){.row{flex-wrap:wrap}.r-price{flex-direction:row;align-items:baseline;gap:10px;width:100%;text-align:left;margin-top:2px;padding-left:0}.r-price b{font-size:1.3rem}}
 .tg.unl{background:#fef3c7;color:#92400e}
+
+/* ===== 가이드·데이터 분석 ===== */
+.gcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:12px 0}
+.gcard{display:block;border:1px solid var(--line);border-radius:var(--r);padding:16px;background:#fff}
+.gcard b{display:block;margin-bottom:6px;line-height:1.4}
+.gcard span{display:block;color:var(--sub);font-size:.86rem;line-height:1.5}
+.garticle{line-height:1.8}
+.garticle h2{font-size:1.15rem}
+.garticle h2:first-child{margin-top:0}
+.tscroll{overflow-x:auto;margin:12px 0}
+.gt{width:100%;border-collapse:collapse;font-size:.9rem}
+.gt th,.gt td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;white-space:nowrap}
+.gt th{background:#f7f8f9}
+.gbars{margin:12px 0}
+.gbar{display:grid;grid-template-columns:96px 1fr 72px;gap:10px;align-items:center;margin:6px 0;font-size:.88rem}
+.gbar i{display:block;height:12px;border-radius:6px;width:var(--w);min-width:2px;background:#10b981}
+.gbar b{text-align:right}
+@media(max-width:1000px){.gnav>a:not(.on){display:none}}

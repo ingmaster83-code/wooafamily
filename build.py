@@ -13,6 +13,7 @@ from itertools import combinations
 sys.stdout.reconfigure(encoding="utf-8")
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "collect"))
+import build_guide  # noqa: E402
 import config as C  # noqa: E402
 from categories import assign  # noqa: E402
 
@@ -185,11 +186,14 @@ def header(active=""):
          f'<em>{esc(s["title"])} · 준비 중</em></span></span>') for s in SERVICES)
     return (f'<header class="gh"><div class="wrap gh-in"><a class="logo" href="/"><i>우</i>{C.SITE_NAME}</a>'
             f'<nav class="gnav"><div class="dd"><button type="button" class="dd-b">전체 서비스 <span>▾</span></button>'
-            f'<div class="dd-m">{menu}</div></div>'
+            f'<div class="dd-m">{menu}<a class="mi" href="/report/"><span class="mi-ic">📊</span><span><b>분석</b><em>생활비 데이터 분석</em></span></a>'
+            f'<a class="mi" href="/guide/"><span class="mi-ic">📘</span><span><b>가이드</b><em>절약 가이드</em></span></a></div></div>'
             f'<a href="{SEC}/" class="{"on" if active == "phone" else ""}">알뜰폰 요금제</a>'
             f'<a href="{SEC}/calculator/" class="{"on" if active == "calc" else ""}">절약 계산기</a>'
             f'<a href="/deal/" class="{"on" if active == "deal" else ""}">편의점·마트 행사</a>'
             f'<a href="/today/" class="{"on" if active == "today" else ""}">오늘의 특가</a>'
+            f'<a href="/report/" class="{"on" if active == "report" else ""}">데이터 분석</a>'
+            f'<a href="/guide/" class="{"on" if active == "guide" else ""}">절약 가이드</a>'
             f'<a href="/about/">소개</a></nav></div></header>')
 
 
@@ -227,7 +231,7 @@ def footer(stamp, finder_js=False):
             f'<div><div class="logo sm"><i>우</i>{C.SITE_NAME}</div><p class="muted">{C.TAGLINE}.<br>'
             f'생활비를 줄여주는 정보를 한곳에 모았어요.</p></div>'
             f'<div><h4>서비스</h4>{live}{soon}</div>'
-            f'<div><h4>안내</h4><a href="/about/">서비스 소개·수집 정책</a><a href="/privacy/">개인정보처리방침</a></div></div>'
+            f'<div><h4>안내</h4><a href="/guide/">절약 가이드</a><a href="/report/">데이터 분석</a><a href="/about/">서비스 소개·수집 정책</a><a href="/privacy/">개인정보처리방침</a></div></div>'
             f'<div class="gf-note"><p>요금 정보는 각 통신사 공식 홈페이지를 기준으로 하루 여러 번 확인해 갱신합니다(최근 확인: {stamp}). '
             f'실제 가입 조건과 요금은 반드시 통신사 화면에서 다시 확인하세요. 우아패밀리는 통신사의 대리·중개 사이트가 아닙니다.</p>{contact}'
             f'<p>© 2026 {C.SITE_NAME}</p></div></div></footer>{kakao_key_script}<script src="/share.js"></script>{'<script src="/finder.js"></script>' if finder_js else ''}</body></html>')
@@ -797,6 +801,7 @@ def build():
           f'<p class="more"><a href="{SEC}/discount/lifetime/">평생 할인 요금제 {n_life}개 전체 보기 →</a></p></section>'
           f'<section class="col-r"><h2 class="sh">조건으로 찾기</h2><div class="card tight">{"".join(hq)}</div>'
           f'{phone_carousel()}<h2 class="sh">통신사별 요금제</h2><div class="card tight cls">{car_list}</div></section></div>'
+          f'{build_guide.home_section(esc)}'
           f'<section class="trust c"><div><b>공식 정보만</b><p>통신사 공식 홈페이지와 LG U+ 알뜰폰 허브(알닷)에 공개된 정보만 수집하고 원문 링크·확인 시각을 표시해요.</p></div>'
           f'<div><b>순서는 요금 기준</b><p>광고·제휴와 무관하게 장기 월 요금 낮은 순으로 정렬해요.</p></div>'
           f'<div><b>하루 여러 번 갱신</b><p>자동으로 다시 확인해 바뀐 요금을 빠르게 반영해요.</p></div></section></main>' + footer(stamp).replace("</body>", '<script src="/pcar.js"></script></body>'))
@@ -813,6 +818,8 @@ def build():
              "<h2>요금 표기 기준</h2><ul><li><b>지금 월 요금</b>: 지금 가입했을 때 처음 내는 월 요금</li>"
              "<li><b>장기 월 요금</b>: 기간 할인이 끝난 뒤(평생 할인이면 지금과 동일)의 월 요금. 순위와 정렬의 기본 기준입니다.</li>"
              "<li><b>평생 할인</b>은 통신사가 그렇게 안내한 요금제만 표시하며, 사용 실적 등 유지 조건은 통신사 안내를 확인해야 합니다.</li></ul>"
+             "<h2>데이터 분석과 가이드</h2><p><a href=\"/report/\">데이터 분석</a>은 수집한 요금제·행사 정보를 직접 집계한 값이며 데이터가 갱신되면 다시 계산됩니다. "
+             "<a href=\"/guide/\">절약 가이드</a>는 가입·구매 전에 확인할 내용을 직접 정리한 글입니다.</p>"
              "<h2>광고·제휴 안내</h2><p>일부 페이지 하단의 자급제폰 목록은 쿠팡 파트너스 활동의 일환으로 제공되며, 이에 따른 일정액의 수수료를 제공받습니다. "
              "요금제 순서는 광고·제휴와 무관하게 요금 기준으로 정렬됩니다.</p>"
              + (f"<h2>정정 요청</h2><p>표시된 내용이 통신사 화면과 다르면 {esc(C.CONTACT_EMAIL)}로 알려주세요.</p>" if C.CONTACT_EMAIL else "")
@@ -887,6 +894,10 @@ def build():
     import build_today
     build_today.build_today({"esc": esc, "C": C, "write": write, "head": head, "header": header, "footer": footer, "crumbs": crumbs,
                              "HERE": HERE, "stamp": stamp, "ymd": ymd, "gold": GOLD})
+
+    # --- 절약 가이드 · 데이터 분석
+    build_guide.build_guides({"esc": esc, "C": C, "write": write, "head": head, "header": header, "footer": footer, "crumbs": crumbs,
+                              "plans": plans, "labels": LABELS, "HERE": HERE, "stamp": stamp, "ymd": ymd})
 
     # --- sitemap / robots / 404
     urls = "".join(f"<url><loc>{C.DOMAIN}{u}</loc><lastmod>{ymd}</lastmod></url>" for u in pages)
