@@ -1,179 +1,11 @@
 [
  {
-  "store": "이마트24",
-  "title": "12월 소문내기 이벤트",
-  "period": "2026-12-11 ~ 2026-12-25",
-  "image": "https://emart24.co.kr/image/MjgxMjA4",
-  "url": "https://emart24.co.kr/event/8845",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 왕뚜껑 사전예약 30% 쿠폰할인 이벤트",
-  "period": "2026-12-10 ~ 2026-12-15",
-  "image": "https://emart24.co.kr/image/MjgxMjAw",
-  "url": "https://emart24.co.kr/event/8843",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 CJ 기프트카드 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgxMTA3",
-  "url": "https://emart24.co.kr/event/8801",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 보틀오더 쿠폰 할인 모아보기!",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTk2",
-  "url": "https://emart24.co.kr/event/8746",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 사전예약 카드할인 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTg5",
-  "url": "https://emart24.co.kr/event/8745",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 ALL겨울 스위트 플러팅 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTc4",
-  "url": "https://emart24.co.kr/event/8744",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 월간 신상 하이라이트 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTc0",
-  "url": "https://emart24.co.kr/event/8743",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 보틀오더 카드할인 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgxMjY1",
-  "url": "https://emart24.co.kr/event/8742",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 옐로우 혜택 모아보기!",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTQw",
-  "url": "https://emart24.co.kr/event/8728",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 매장 주류 할인 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTM2",
-  "url": "https://emart24.co.kr/event/8727",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 돈아낄팁 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTMy",
-  "url": "https://emart24.co.kr/event/8726",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 신규 택배서비스 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTg0",
-  "url": "https://emart24.co.kr/event/8724",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 QWER 샌드위치 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTE2",
-  "url": "https://emart24.co.kr/event/8722",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 제휴이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTAz",
-  "url": "https://emart24.co.kr/event/8721",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 앱 통합바코드 프로모션",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwODkx",
-  "url": "https://emart24.co.kr/event/8705",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 유물Z 콜라보 이벤트",
-  "period": "2026-12-02 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgxMDAy",
-  "url": "https://emart24.co.kr/event/8704",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 신규가입 이벤트",
-  "period": "2026-12-03 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwOTQz",
-  "url": "https://emart24.co.kr/event/8703",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "12월 인기 애니 피규어 사전예약 이벤트",
-  "period": "2026-12-01 ~ 2026-12-31",
-  "image": "https://emart24.co.kr/image/MjgwODYx",
-  "url": "https://emart24.co.kr/event/8702",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "[11-12월] 트렌드랩 닌텐도 이벤트",
-  "period": "2026-11-25 ~ 2026-12-21",
-  "image": "https://emart24.co.kr/image/MjgwODU3",
-  "url": "https://emart24.co.kr/event/8701",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "[11-12월] 옐로우 굿즈 스탬프 이벤트",
-  "period": "2026-11-16 ~ 2026-12-15",
-  "image": "https://emart24.co.kr/image/MjgwNjYz",
-  "url": "https://emart24.co.kr/event/8641",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
-  "store": "이마트24",
-  "title": "[11-12월] 초판본 도서 콜라보 스탬프 이벤트",
-  "period": "2026-11-13 ~ 2026-12-12",
-  "image": "https://emart24.co.kr/image/MjgwNDMy",
-  "url": "https://emart24.co.kr/event/8562",
-  "fetched_at": "2026-12-11 19:15"
- },
- {
   "store": "이마트에브리데이",
   "title": "전단기획전 e번주 전단행사 상품",
   "period": "2026-12-10 ~ 2026-12-16",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=bKjFpmF2vyaVSccZdlrK",
-  "fetched_at": "2026-12-11 19:15"
+  "fetched_at": "2026-12-12 10:08"
  },
  {
   "store": "이마트에브리데이",
@@ -181,7 +13,7 @@
   "period": "2026-12-10 ~ 2026-12-16",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=6fxgGS47IZVL6In8RoqI",
-  "fetched_at": "2026-12-11 19:15"
+  "fetched_at": "2026-12-12 10:08"
  },
  {
   "store": "이마트에브리데이",
@@ -189,15 +21,15 @@
   "period": "2026-12-10 ~ 2026-12-16",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=fBlv35lTJ5c0xOpIYFxl",
-  "fetched_at": "2026-12-11 19:15"
+  "fetched_at": "2026-12-12 10:08"
  },
  {
   "store": "이마트에브리데이",
   "title": "전단기획전 단 7일간, 매일 달라지는 혜택!",
-  "period": "2026-12-11 ~ 2026-12-11",
+  "period": "2026-12-12 ~ 2026-12-12",
   "image": null,
-  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=nOhVVb4viDUeyQreJlny",
-  "fetched_at": "2026-12-11 19:15"
+  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=OLFSySkJvZpx9wmLbl8m",
+  "fetched_at": "2026-12-12 10:08"
  },
  {
   "store": "이마트에브리데이",
@@ -205,7 +37,7 @@
   "period": "2026-12-10 ~ 2026-12-16",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=SFwSStQwdmibCemFSzGi",
-  "fetched_at": "2026-12-11 19:15"
+  "fetched_at": "2026-12-12 10:08"
  },
  {
   "store": "이마트에브리데이",
@@ -213,7 +45,7 @@
   "period": "2026-12-10 ~ 2026-12-16",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=ITFgFh80r727fVD54DTP",
-  "fetched_at": "2026-12-11 19:15"
+  "fetched_at": "2026-12-12 10:08"
  },
  {
   "store": "이마트에브리데이",
@@ -221,7 +53,7 @@
   "period": "2026-12-03 ~ 2026-12-16",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=akWwSbQUojMJbq84bZuK",
-  "fetched_at": "2026-12-11 19:15"
+  "fetched_at": "2026-12-12 10:08"
  },
  {
   "store": "이마트에브리데이",
@@ -229,7 +61,7 @@
   "period": "2026-12-10 ~ 2026-12-16",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=HaYoE1baEXs0BnVMU8az",
-  "fetched_at": "2026-12-11 19:15"
+  "fetched_at": "2026-12-12 10:08"
  },
  {
   "store": "이마트에브리데이",
@@ -237,7 +69,7 @@
   "period": "2026-12-10 ~ 2026-12-16",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=nR6W6AAec8rnlRcJqVNG",
-  "fetched_at": "2026-12-11 19:15"
+  "fetched_at": "2026-12-12 10:08"
  },
  {
   "store": "이마트에브리데이",
@@ -245,7 +77,7 @@
   "period": "2026-12-03 ~ 2026-12-16",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=slLV2VRRyiFNcWL9BzoE",
-  "fetched_at": "2026-12-11 19:15"
+  "fetched_at": "2026-12-12 10:08"
  },
  {
   "store": "이마트에브리데이",
@@ -253,7 +85,7 @@
   "period": "2026-12-10 ~ 2026-12-16",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=J9bV4zHxE1O3T6eubHDo",
-  "fetched_at": "2026-12-11 19:15"
+  "fetched_at": "2026-12-12 10:08"
  },
  {
   "store": "이마트에브리데이",
@@ -261,7 +93,7 @@
   "period": "2026-12-03 ~ 2026-12-23",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=ugiPE7e20jxGM2hzf4tG",
-  "fetched_at": "2026-12-11 19:15"
+  "fetched_at": "2026-12-12 10:08"
  },
  {
   "store": "이마트에브리데이",
@@ -269,7 +101,7 @@
   "period": "2026-12-10 ~ 2026-12-16",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=yzqSlrFLvjpE6Pr3ux49",
-  "fetched_at": "2026-12-11 19:15"
+  "fetched_at": "2026-12-12 10:08"
  },
  {
   "store": "이마트에브리데이",
@@ -277,7 +109,7 @@
   "period": "2026-12-03 ~ 2026-12-16",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=OvJPeAtyUzfHSx9YmEAI",
-  "fetched_at": "2026-12-11 19:15"
+  "fetched_at": "2026-12-12 10:08"
  },
  {
   "store": "이마트에브리데이",
@@ -285,7 +117,7 @@
   "period": "2026-11-12 ~ 2026-12-31",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=UyO2529TnFE8P9auJjCk",
-  "fetched_at": "2026-12-11 19:15"
+  "fetched_at": "2026-12-12 10:08"
  },
  {
   "store": "이마트에브리데이",
@@ -293,7 +125,7 @@
   "period": "2026-12-11 ~ 2026-12-14",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=sDaCUBP17L6PVh4WN0Lu",
-  "fetched_at": "2026-12-11 19:15"
+  "fetched_at": "2026-12-12 10:08"
  },
  {
   "store": "이마트에브리데이",
@@ -301,6 +133,6 @@
   "period": "2026-12-01 ~ 2026-12-31",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=kOqR7EI2fb6mPlImAzw8",
-  "fetched_at": "2026-12-11 19:15"
+  "fetched_at": "2026-12-12 10:08"
  }
 ]
