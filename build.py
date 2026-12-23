@@ -149,16 +149,22 @@ def combo_url(a, va, b, vb):
 
 
 # ---------------------------------------------------------------- HTML 조각
-def head(title, desc, path, ld=None, noindex=False):
+google_skipped = set()
+
+
+def head(title, desc, path, ld=None, noindex=False, google_skip=False):
     url = C.DOMAIN + path
     ga = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={C.GA_ID}"></script>'
           f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}'
           f'gtag("js",new Date());gtag("config","{C.GA_ID}");</script>') if C.GA_ID else ""
     ads = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={C.ADSENSE_CLIENT}" '
-           f'crossorigin="anonymous"></script>') if C.ADSENSE_CLIENT else ""
+           f'crossorigin="anonymous"></script>') if C.ADSENSE_CLIENT and not google_skip else ""
     ldj = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
     robots = ('<meta name="robots" content="noindex,follow">' if noindex else
               '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">')
+    if google_skip:  # 구글에서만 색인 제외(네이버는 유지). 사이트맵도 sitemap-naver.xml 에만 싣는다
+        robots += '<meta name="googlebot" content="noindex,follow">'
+        google_skipped.add(path)
     img = C.DOMAIN + "/og-default.png"
     social = (f'<meta property="og:image" content="{img}"><meta property="og:image:width" content="1200">'
               f'<meta property="og:image:height" content="630"><meta property="og:image:alt" content="{C.SITE_NAME} — {C.TAGLINE}">'
@@ -224,7 +230,7 @@ def coupang_generic():
 
 def footer(stamp, finder_js=False):
     kakao_key_script = (f'<script>window.WOOA_KAKAO_KEY="{C.KAKAO_JS_KEY}";</script>' if getattr(C, "KAKAO_JS_KEY", "") else "")
-    contact = f'<p>정정 요청: {esc(C.CONTACT_EMAIL)}</p>' if C.CONTACT_EMAIL else ""
+    contact = f'<p>문의·정정 요청: {esc(C.CONTACT_EMAIL)}</p>' if C.CONTACT_EMAIL else ""
     live = "".join(f'<a href="{s["url"]}">{s["name"]} · {esc(s["title"])}</a>' for s in SERVICES if s["live"])
     soon = "".join(f'<span>{s["name"]} <em>준비 중</em></span>' for s in SERVICES if not s["live"])
     return (f'<footer class="gf"><div class="wrap"><div class="gf-grid">'
@@ -397,6 +403,11 @@ def phone_rank_box():
             f'<p class="muted sm">쿠팡 검색 랭킹 기준 인기 자급제폰입니다(판매량 순위가 아님). {esc(PHONES.get("fetched_at", "")[:16])} 확인 · 가격은 수시로 바뀔 수 있어요.</p>'
             f'<div class="prs">{rows}</div>'
             '<p class="fine">‘온라인 가격비교’ 링크는 쿠팡 파트너스 활동의 일환으로, 이를 통해 구매가 이루어지면 일정액의 수수료를 제공받을 수 있습니다.</p></section>')
+
+
+def phone_link():
+    return ('<section class="card"><h3>자급제폰도 함께 알아보기</h3>'
+            '<a class="lnk-b" href="/guide/unlocked-phone/">자급제폰 + 알뜰폰 비교하는 법 →</a></section>')
 
 
 def coupang():
@@ -638,7 +649,7 @@ def build():
         faq_html = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faq)
         ld = [bld, prod_ld, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
-        body = (head(title, desc, path, ld) + header("phone") + subnav() + '<main class="wrap">' + bc +
+        body = (head(title, desc, path, ld, google_skip=True) + header("phone") + subnav() + '<main class="wrap">' + bc +
                 f'<div class="pp"><div class="pp-main"><section class="card hero-card"><div class="hc-top"><span class="tag {p["discount_type"]}">{esc(discount_label(p))}</span>'
                 f'<span class="muted">{esc(p["carrier"])} · {esc(p["network"])}{" · " + p["gen"] if p["gen"] else ""}</span></div>'
                 f'<h1>{esc(p["carrier"])} {esc(p["name"])} 요금제</h1>{flow}<div class="chips">{chips}</div>'
@@ -647,7 +658,7 @@ def build():
                 f'<section class="card"><h2>요금제 상세</h2><p class="prose-p">{esc(summary)}</p><div class="grid">{grid}</div>{rank_txt}</section>'
                 f'{detail_html}{card_html_box}{alt_html}<section class="card"><h2>자주 묻는 질문</h2>{faq_html}</section></div>'
                 f'<aside class="pp-side"><section class="card side-sum"><h3>이 요금제와 비슷한 조건 보기</h3><div class="chips">{chips}</div>'
-                f'<a class="lnk-b" href="{SEC}/">전체 요금제 비교하기 →</a></section>{calc_banner()}{coupang()}</aside></div></main>' + footer(stamp))
+                f'<a class="lnk-b" href="{SEC}/">전체 요금제 비교하기 →</a></section>{calc_banner()}{phone_link()}</aside></div></main>' + footer(stamp))
         write(path, body)
 
     # --- 카테고리 페이지 (단일 + 조합)
@@ -698,7 +709,7 @@ def build():
             ax, vv = parents[0]
             cs = cards_for(carrier=vv) if ax == "carrier" else cards_for(network=vv)
             cat_cards = card_section(cs, f"{LABELS[ax][vv]}에서 쓸 수 있는 제휴카드", compact=True)
-        body = (head(title, desc, path, [bld, itemlist]) + header("phone") + subnav(active_axis) + '<main class="wrap">' + bc +
+        body = (head(title, desc, path, [bld, itemlist], google_skip=len(parents) > 1) + header("phone") + subnav(active_axis) + '<main class="wrap">' + bc +
                 f'<div class="ph-row"><h1 class="ph">{esc(label)} 알뜰폰 요금제</h1>'
                 f'<p class="muted">요금제 {n}개 · 최저 장기 월 {won(min(effs))} · 평생 할인 {life}개</p></div>'
                 + finder(sel, f"{int(ymd[5:7])}/{int(ymd[8:10])} {stamp[11:]}", carriers)
@@ -828,6 +839,7 @@ def build():
           + header() + about + footer(stamp))
     priv = ('<main class="wrap narrow"><h1 class="ph">개인정보처리방침</h1><section class="card prose">'
             "<p>우아패밀리는 회원가입·로그인 기능이 없으며 이름, 연락처 등 개인정보를 직접 수집하지 않습니다.</p>"
+            f"<h2>문의</h2><p>개인정보와 사이트 내용에 관한 문의: {esc(C.CONTACT_EMAIL)}</p>"
             "<h2>자동 수집 정보</h2><p>서비스 개선을 위해 Google Analytics가 쿠키·접속 로그(방문 페이지, 기기·브라우저 정보 등 비식별 정보)를 수집할 수 있습니다. "
             "브라우저 설정에서 쿠키를 거부할 수 있습니다.</p>"
             "<h2>제3자 광고·제휴</h2><p>쿠팡 파트너스 배너 등 외부 서비스가 자체 쿠키를 사용할 수 있으며, 해당 서비스의 개인정보 처리 정책이 적용됩니다.</p><p>이 사이트는 Google 애드센스 등 제3자 광고 서비스를 이용할 수 있습니다. Google을 포함한 제3자 광고 사업자는 쿠키를 사용하여 이용자가 이 사이트나 다른 사이트를 방문한 기록을 바탕으로 광고를 게재할 수 있습니다. 이용자는 <a href=\"https://adssettings.google.com\" rel=\"noopener\" target=\"_blank\">Google 광고 설정</a>에서 맞춤 광고를 해제할 수 있습니다.</p>"
@@ -896,13 +908,14 @@ def build():
                              "HERE": HERE, "stamp": stamp, "ymd": ymd, "gold": GOLD})
 
     # --- 절약 가이드 · 데이터 분석
-    build_guide.build_guides({"esc": esc, "C": C, "write": write, "head": head, "header": header, "footer": footer, "crumbs": crumbs,
+    build_guide.build_guides({"extra": {"unlocked-phone": phone_rank_box()}, "esc": esc, "C": C, "write": write, "head": head, "header": header, "footer": footer, "crumbs": crumbs,
                               "plans": plans, "labels": LABELS, "HERE": HERE, "stamp": stamp, "ymd": ymd})
 
     # --- sitemap / robots / 404
-    urls = "".join(f"<url><loc>{C.DOMAIN}{u}</loc><lastmod>{ymd}</lastmod></url>" for u in pages)
-    open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8").write(
-        f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>')
+    for name, urls_in in (("sitemap.xml", [u for u in pages if u not in google_skipped]), ("sitemap-naver.xml", pages)):
+        urls = "".join(f"<url><loc>{C.DOMAIN}{u}</loc><lastmod>{ymd}</lastmod></url>" for u in urls_in)
+        open(os.path.join(OUT, name), "w", encoding="utf-8").write(
+            f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>')
     if C.ADSENSE_CLIENT:  # 애드센스 ads.txt (표준 형식)
         pub = C.ADSENSE_CLIENT.replace("ca-pub-", "pub-")
         open(os.path.join(OUT, "ads.txt"), "w", encoding="utf-8").write(f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n")

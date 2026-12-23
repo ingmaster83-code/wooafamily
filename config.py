@@ -5,7 +5,7 @@ DOMAIN = "https://wooafamily.com"
 SECTION_NAME = "알뜰폰 요금제 비교"
 
 GA_ID = "G-9ZGENFSXWC"          # 포트폴리오 공통 GA 속성(분리하려면 교체)
-CONTACT_EMAIL = ""              # 비어 있으면 연락처 문구를 노출하지 않음 — 정정 신고용 이메일을 넣을 것
+CONTACT_EMAIL = "wooahouse02@gmail.com"   # 문의·정정 신고용(푸터·소개·개인정보 페이지)
 
 # 쿠팡 파트너스: 도메인 단위 등록 필요(wooafamily.com). 자급제폰 키워드형 캐러셀 배너를 새로 만들면 ID를 교체.
 COUPANG_ID = 980427

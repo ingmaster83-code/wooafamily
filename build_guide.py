@@ -180,7 +180,7 @@ def build_guides(ctx):
         faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in g["faq"]]}
         inner = (f'<h1 class="ph">{esc(g["title"])}</h1><p class="muted">최종 수정 {g["date"]}</p>'
-                 f'<article class="card prose garticle">{g["body"]}{MORE.get(g["slug"], "")}</article>'
+                 f'<article class="card prose garticle">{g["body"]}{MORE.get(g["slug"], "")}</article>{ctx.get("extra", {}).get(g["slug"], "")}'
                  f'<section class="card prose"><h2>자주 묻는 질문</h2>{faq}</section>'
                  f'<h2 class="sh">이어서 보기</h2>{cards([(f"/guide/{x['slug']}/", x["title"], x["desc"]) for x in rel])}')
         page(path, g["title"], g["desc"], [("/", "홈"), ("/guide/", "절약 가이드"), (None, g["title"])], inner, "guide",
