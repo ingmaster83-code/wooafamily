@@ -1,85 +1,85 @@
 {
- "fetched_at": "2026-12-26 08:55",
+ "fetched_at": "2026-12-26 23:45",
  "basis": "쿠팡 검색 랭킹",
  "items": [
   {
-   "name": "전시몰닷컴 S25 Edge 자급제 풀박스패키지 SM-S937N_NP, 티타늄 제트블랙_NP, 256GB",
-   "price": 899000,
-   "image": "https://image15.coupangcdn.com/image/vendor_inventory/989b/6bcffdd2ab320f62d0377642ccfc3d19cbf0eed19f3a8e3cd1aa178e2760.png",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=9709047565&itemId=29048279332&vendorItemId=96310318194&traceid=V0-153-78d660eb408dfd44&clickBeacon=8e10d240-00be-11f2-b825-70f365b887a7%7E3&requestid=20261226085442855069990621&token=31850C%7CMIXED&pt=1&slot=4",
+   "name": "삼성전자 갤럭시 A37 자급제 SM-A376N",
+   "price": 506030,
+   "image": "https://img4a.coupangcdn.com/image/retail/images/210510709489953-579dfc8a-9b63-401a-a3ac-f0ac971893de.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=9580733104&itemId=28598531951&vendorItemId=95542232974&traceid=V0-153-e59bd5ae7a201ee4&requestid=20261226234501384246185347&token=31850C%7CMIXED&pt=0&slot=3",
    "rocket": true,
    "rank": 1
   },
   {
-   "name": "KT스카이라이프 일반유심 모바일 알뜰폰 무약정 LTE 5G 갤럭시S Z폴더블8 아이폰18 Pro 갤럭시S26 자급제",
-   "price": 2300,
-   "image": "https://img3c.coupangcdn.com/image/retail/images/10496625934256-e7bc3366-8618-46cf-ac32-e449f1d61422.png",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=7612664086&itemId=20165417185&vendorItemId=87257762310&traceid=V0-153-09c02fcdf5ea0fad&clickBeacon=8ead1240-00be-11f2-85b1-dc9f8fc6e98c%7E3&requestid=20261226085443804113389146&token=31850C%7CMIXED&pt=1&slot=4",
-   "rocket": true,
+   "name": "Apple 2022 아이폰 SE 3세대 자급제",
+   "price": 398000,
+   "image": "https://img3c.coupangcdn.com/image/vendor_inventory/6783/c5956d12214da39ba235d19363ab1c64224746fce6dfd6cb04912709dad7.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=6396531908&itemId=13660508626&vendorItemId=96496852444&traceid=V0-153-b1def077593032a5&requestid=20261226234503032203950120&token=31850C%7CMIXED&pt=0&slot=6",
+   "rocket": false,
    "rank": 2
-  },
-  {
-   "name": "삼성전자 갤럭시 S26 자급제 SM-S942N",
-   "price": 1230170,
-   "image": "https://img4c.coupangcdn.com/image/retail/images/34177500481008-1ceed4fd-787e-4e83-8e54-6c1cf118fa0f.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=9309948201&itemId=27585748908&vendorItemId=94549347707&traceid=V0-153-9ad9bae6015dfb02&requestid=20261226085447352081300697&token=31850C%7CMIXED&pt=0&slot=6",
-   "rocket": true,
-   "rank": 3
-  },
-  {
-   "name": "Apple 아이폰 17 자급제",
-   "price": 1732500,
-   "image": "https://image3.coupangcdn.com/image/retail/images/47382310863371-54c9937f-e32a-4426-8593-aba81126f0b4.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=9024167492&itemId=26462329873&vendorItemId=93437609237&traceid=V0-153-96f1bb4c89dba906&requestid=20261226085448276129537398&token=31850C%7CMIXED&pt=0&slot=6",
-   "rocket": true,
-   "rank": 4
-  },
-  {
-   "name": "삼성전자 갤럭시 A32 자급제 핸드폰 64GB",
-   "price": 151300,
-   "image": "https://img3c.coupangcdn.com/image/vendor_inventory/image_audit/stage/manual/c42cf9feed20fab0e7a9f9d3f88334a9f54cdc0795bd33b05de0f3be536e_1789633772221.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=5115871283&itemId=6987417028&vendorItemId=96301645165&traceid=V0-153-b5b1ef163133e723&requestid=20261226085449486283280060&token=31850C%7CMIXED&pt=0&slot=6",
-   "rocket": false,
-   "rank": 5
-  },
-  {
-   "name": "Apple 아이폰 17 Pro 자급제",
-   "price": 1605600,
-   "image": "https://image2.coupangcdn.com/image/retail/images/24628722769186-fdfe4254-6d75-4837-bf0a-0268ef1b3807.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=9024167576&itemId=26462330287&vendorItemId=93437609640&traceid=V0-153-81d4af092486a31f&requestid=20261226085450536203959005&token=31850C%7CMIXED&pt=0&slot=9",
-   "rocket": true,
-   "rank": 6
-  },
-  {
-   "name": "Apple 아이폰 18 Pro 자급제",
-   "price": 1890400,
-   "image": "https://img2a.coupangcdn.com/image/retail/images/2026/09/10/7/8/f0333e44-2ec4-4ec7-a645-6cb73ccccde8.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=9729253115&itemId=29114764221&vendorItemId=96039351369&traceid=V0-153-dcea490a24c9a19a&requestid=20261226085451784044466801&token=31850C%7CGM&pt=0&slot=1",
-   "rocket": true,
-   "rank": 7
-  },
-  {
-   "name": "삼성전자 갤럭시 A37 자급제 SM-A376N",
-   "price": 506030,
-   "image": "https://image12.coupangcdn.com/image/retail/images/210510709489953-579dfc8a-9b63-401a-a3ac-f0ac971893de.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=9580733104&itemId=28598531951&vendorItemId=95542232974&traceid=V0-153-e59bd5ae7a201ee4&requestid=20261226085442855069990621&token=31850C%7CMIXED&pt=0&slot=6",
-   "rocket": true,
-   "rank": 8
-  },
-  {
-   "name": "Apple 아이폰 11 Pro 자급제",
-   "price": 418000,
-   "image": "https://img4a.coupangcdn.com/image/vendor_inventory/5f03/0cd1af9179d75a7ce6e30c8f079fe4145d473050a0d775cc3edc162cb06a.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=9867788662&itemId=29559199631&vendorItemId=96464379995&traceid=V0-153-bae6f4c8b1aa63e6&requestid=20261226085443804113389146&token=31850C%7CMIXED&pt=0&slot=6",
-   "rocket": false,
-   "rank": 9
   },
   {
    "name": "삼성전자 갤럭시 A18 자급제 SM-A185N",
    "price": 366620,
-   "image": "https://img5a.coupangcdn.com/image/retail/images/81609474276195-c001b579-7baa-45b1-b92c-9ecca7832874.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=9779807542&itemId=29278212862&vendorItemId=96194958020&traceid=V0-153-ce6f1526fbd49ff3&requestid=20261226085445255204057176&token=31850C%7CMIXED&pt=0&slot=6",
+   "image": "https://image8.coupangcdn.com/image/retail/images/81609474276195-c001b579-7baa-45b1-b92c-9ecca7832874.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=9779807542&itemId=29278212862&vendorItemId=96194958020&traceid=V0-153-ce6f1526fbd49ff3&requestid=20261226234504240274221461&token=31850C%7CMIXED&pt=0&slot=1",
    "rocket": true,
+   "rank": 3
+  },
+  {
+   "name": "앤텔레콤 알뜰폰 선불폰 선불유심(KT.LG) 당일개통 빠른배송 빠른개통 자급제폰 선불요금제, 1개, 30일, 무제한",
+   "price": 5220,
+   "image": "https://image14.coupangcdn.com/image/vendor_inventory/811d/4b8068c94a80638843c022afef183908135befe68eff43d96b6e604289ed.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=8161639589&itemId=23270761552&vendorItemId=90303098115&traceid=V0-153-05b300f96dd39eec&clickBeacon=f06f1790-013a-11f2-a5d8-780cc08015c8%7E3&requestid=20261226234505496311905746&token=31850C%7CMIXED&pt=1&slot=3",
+   "rocket": true,
+   "rank": 4
+  },
+  {
+   "name": "삼성전자 갤럭시 S26 자급제 SM-S942N",
+   "price": 1230170,
+   "image": "https://img2a.coupangcdn.com/image/retail/images/34177500481008-1ceed4fd-787e-4e83-8e54-6c1cf118fa0f.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=9309948201&itemId=27585748908&vendorItemId=94549347707&traceid=V0-153-9ad9bae6015dfb02&requestid=20261226234507258015775609&token=31850C%7CMIXED&pt=0&slot=3",
+   "rocket": true,
+   "rank": 5
+  },
+  {
+   "name": "Apple 아이폰 17 자급제",
+   "price": 1732500,
+   "image": "https://image15.coupangcdn.com/image/retail/images/47382310863371-54c9937f-e32a-4426-8593-aba81126f0b4.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=9024167492&itemId=26462329873&vendorItemId=93437609237&traceid=V0-153-96f1bb4c89dba906&requestid=20261226234508168308071273&token=31850C%7CMIXED&pt=0&slot=6",
+   "rocket": true,
+   "rank": 6
+  },
+  {
+   "name": "삼성전자 갤럭시 A32 자급제 핸드폰 64GB",
+   "price": 140000,
+   "image": "https://image14.coupangcdn.com/image/vendor_inventory/1b57/6bb28e4d6fedc8062e7174b05d00f286ea917bff39283268f8dc7d17a390.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=5115871283&itemId=6987417028&vendorItemId=96301645165&traceid=V0-153-b5b1ef163133e723&requestid=20261226234509099147298896&token=31850C%7CMIXED&pt=0&slot=4",
+   "rocket": false,
+   "rank": 7
+  },
+  {
+   "name": "Apple 아이폰 17 Pro 자급제",
+   "price": 1605600,
+   "image": "https://img2a.coupangcdn.com/image/retail/images/24628722769186-fdfe4254-6d75-4837-bf0a-0268ef1b3807.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=9024167576&itemId=26462330287&vendorItemId=93437609640&traceid=V0-153-81d4af092486a31f&requestid=20261226234510126274222622&token=31850C%7CGM&pt=0&slot=5",
+   "rocket": true,
+   "rank": 8
+  },
+  {
+   "name": "Apple 아이폰 18 Pro 자급제",
+   "price": 1890400,
+   "image": "https://img5c.coupangcdn.com/image/retail/images/2026/09/10/7/8/f0333e44-2ec4-4ec7-a645-6cb73ccccde8.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=9729253115&itemId=29114764221&vendorItemId=96039351369&traceid=V0-153-dcea490a24c9a19a&requestid=20261226234511295175000433&token=31850C%7CGM&pt=0&slot=1",
+   "rocket": true,
+   "rank": 9
+  },
+  {
+   "name": "삼성전자 갤럭시 S25 자급제 SM-S931N",
+   "price": 587180,
+   "image": "https://img3a.coupangcdn.com/image/vendor_inventory/2818/d3730f03fab3931891812f819fd0a21470dd0b4442cf4debc392d51f90a1.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5600192&pageKey=8493748728&itemId=24875536730&vendorItemId=96481265843&traceid=V0-153-b2aeef36c20f2fb6&requestid=20261226234512442167905931&token=31850C%7CGM&pt=0&slot=1",
+   "rocket": false,
    "rank": 10
   }
  ]
