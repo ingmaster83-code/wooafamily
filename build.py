@@ -187,9 +187,7 @@ def head(title, desc, path, ld=None, noindex=False, google_skip=False):
 def header(active=""):
     menu = "".join(
         (f'<a class="mi" href="{s["url"]}"><span class="mi-ic">{s["icon"]}</span><span><b>{s["name"]}</b>'
-         f'<em>{esc(s["title"])}</em></span></a>') if s["live"] else
-        (f'<span class="mi off"><span class="mi-ic">{s["icon"]}</span><span><b>{s["name"]}</b>'
-         f'<em>{esc(s["title"])} · 준비 중</em></span></span>') for s in SERVICES)
+         f'<em>{esc(s["title"])}</em></span></a>') for s in SERVICES if s["live"])
     return (f'<header class="gh"><div class="wrap gh-in"><a class="logo" href="/"><i>우</i>{C.SITE_NAME}</a>'
             f'<nav class="gnav"><div class="dd"><button type="button" class="dd-b">전체 서비스 <span>▾</span></button>'
             f'<div class="dd-m">{menu}<a class="mi" href="/report/"><span class="mi-ic">📊</span><span><b>분석</b><em>생활비 데이터 분석</em></span></a>'
@@ -232,11 +230,10 @@ def footer(stamp, finder_js=False):
     kakao_key_script = (f'<script>window.WOOA_KAKAO_KEY="{C.KAKAO_JS_KEY}";</script>' if getattr(C, "KAKAO_JS_KEY", "") else "")
     contact = f'<p>문의·정정 요청: {esc(C.CONTACT_EMAIL)}</p>' if C.CONTACT_EMAIL else ""
     live = "".join(f'<a href="{s["url"]}">{s["name"]} · {esc(s["title"])}</a>' for s in SERVICES if s["live"])
-    soon = "".join(f'<span>{s["name"]} <em>준비 중</em></span>' for s in SERVICES if not s["live"])
     return (f'<footer class="gf"><div class="wrap"><div class="gf-grid">'
             f'<div><div class="logo sm"><i>우</i>{C.SITE_NAME}</div><p class="muted">{C.TAGLINE}.<br>'
             f'생활비를 줄여주는 정보를 한곳에 모았어요.</p></div>'
-            f'<div><h4>서비스</h4>{live}{soon}</div>'
+            f'<div><h4>서비스</h4>{live}</div>'
             f'<div><h4>안내</h4><a href="/guide/">절약 가이드</a><a href="/report/">데이터 분석</a><a href="/about/">서비스 소개·수집 정책</a><a href="/privacy/">개인정보처리방침</a></div></div>'
             f'<div class="gf-note"><p>요금 정보는 각 통신사 공식 홈페이지를 기준으로 하루 여러 번 확인해 갱신합니다(최근 확인: {stamp}). '
             f'실제 가입 조건과 요금은 반드시 통신사 화면에서 다시 확인하세요. 우아패밀리는 통신사의 대리·중개 사이트가 아닙니다.</p>{contact}'
@@ -781,9 +778,6 @@ def build():
         if sv["live"]:
             svc_cards.append(f'<a class="svc c" href="{sv["url"]}"><span class="svc-ic">{sv["icon"]}</span><span class="svc-b"><b>{esc(sv["title"])}</b>'
                              f'<span class="muted">{esc(sv["desc"])}</span></span><span class="svc-go">→</span></a>')
-        else:
-            svc_cards.append(f'<div class="svc c off"><span class="svc-ic">{sv["icon"]}</span><span class="svc-b"><b>{esc(sv["title"])}</b>'
-                             f'<span class="muted">{esc(sv["desc"])}</span></span><span class="soon">준비 중</span></div>')
     hq = []
     for ax in ["network", "data", "price", "voice", "discount"]:
         ch = "".join(f'<a class="chip" href="{cat_url(ax, v)}">{esc(LABELS[ax][v])} <i>{len(ss)}</i></a>'
