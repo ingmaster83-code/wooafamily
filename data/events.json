@@ -1,11 +1,35 @@
 [
  {
   "store": "이마트24",
+  "title": "1월 사전예약 카드할인 이벤트",
+  "period": "2026-12-30 ~ 2027-01-31",
+  "image": "https://emart24.co.kr/image/MjgxNjkz",
+  "url": "https://emart24.co.kr/event/8962",
+  "fetched_at": "2026-12-30 01:16"
+ },
+ {
+  "store": "이마트24",
+  "title": "1월 QWER 샌드위치 포토카드 이벤트",
+  "period": "2026-12-30 ~ 2027-01-31",
+  "image": "https://emart24.co.kr/image/MjgxNjgz",
+  "url": "https://emart24.co.kr/event/8961",
+  "fetched_at": "2026-12-30 01:16"
+ },
+ {
+  "store": "이마트24",
+  "title": "이마트24 플래그십 스토어 트렌드랩/K-FOOD 단독 판매",
+  "period": "2026-12-30 ~ 2027-01-31",
+  "image": "https://emart24.co.kr/image/MjgxNTY2",
+  "url": "https://emart24.co.kr/event/8928",
+  "fetched_at": "2026-12-30 01:16"
+ },
+ {
+  "store": "이마트24",
   "title": "12월 인기 애니 피규어 사전예약 이벤트",
   "period": "2026-12-24 ~ 2027-01-31",
   "image": "https://emart24.co.kr/image/MjgxNTQ5",
   "url": "https://emart24.co.kr/event/8924",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -13,7 +37,7 @@
   "period": "2026-12-28 ~ 2027-02-12",
   "image": "https://emart24.co.kr/image/MjgxNjg5",
   "url": "https://emart24.co.kr/event/8921",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -21,7 +45,7 @@
   "period": "2026-12-23 ~ 2027-01-14",
   "image": "https://emart24.co.kr/image/MjgxNTEz",
   "url": "https://emart24.co.kr/event/8902",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -29,7 +53,7 @@
   "period": "2026-12-21 ~ 2026-12-30",
   "image": "https://emart24.co.kr/image/MjgxMzgy",
   "url": "https://emart24.co.kr/event/8883",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -37,7 +61,7 @@
   "period": "2026-12-16 ~ 2026-12-31",
   "image": "https://emart24.co.kr/image/MjgxMzc3",
   "url": "https://emart24.co.kr/event/8882",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -45,7 +69,7 @@
   "period": "2026-12-14 ~ 2027-01-03",
   "image": "https://emart24.co.kr/image/MjgxMTY4",
   "url": "https://emart24.co.kr/event/8821",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -53,7 +77,7 @@
   "period": "2026-12-01 ~ 2026-12-31",
   "image": "https://emart24.co.kr/image/MjgxMTA3",
   "url": "https://emart24.co.kr/event/8801",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -61,7 +85,7 @@
   "period": "2026-12-01 ~ 2026-12-31",
   "image": "https://emart24.co.kr/image/MjgwOTk2",
   "url": "https://emart24.co.kr/event/8746",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -69,7 +93,7 @@
   "period": "2026-12-01 ~ 2026-12-31",
   "image": "https://emart24.co.kr/image/MjgwOTg5",
   "url": "https://emart24.co.kr/event/8745",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -77,7 +101,7 @@
   "period": "2026-12-01 ~ 2026-12-31",
   "image": "https://emart24.co.kr/image/MjgwOTc4",
   "url": "https://emart24.co.kr/event/8744",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -85,7 +109,7 @@
   "period": "2026-12-01 ~ 2026-12-31",
   "image": "https://emart24.co.kr/image/MjgwOTc0",
   "url": "https://emart24.co.kr/event/8743",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -93,7 +117,7 @@
   "period": "2026-12-01 ~ 2026-12-31",
   "image": "https://emart24.co.kr/image/MjgxMjY1",
   "url": "https://emart24.co.kr/event/8742",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -101,7 +125,7 @@
   "period": "2026-12-01 ~ 2026-12-31",
   "image": "https://emart24.co.kr/image/MjgwOTQw",
   "url": "https://emart24.co.kr/event/8728",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -109,7 +133,7 @@
   "period": "2026-12-01 ~ 2026-12-31",
   "image": "https://emart24.co.kr/image/MjgwOTM2",
   "url": "https://emart24.co.kr/event/8727",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -117,7 +141,7 @@
   "period": "2026-12-01 ~ 2026-12-31",
   "image": "https://emart24.co.kr/image/MjgwOTMy",
   "url": "https://emart24.co.kr/event/8726",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -125,7 +149,7 @@
   "period": "2026-12-01 ~ 2026-12-31",
   "image": "https://emart24.co.kr/image/MjgwOTg0",
   "url": "https://emart24.co.kr/event/8724",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -133,7 +157,7 @@
   "period": "2026-12-01 ~ 2026-12-31",
   "image": "https://emart24.co.kr/image/MjgwOTE2",
   "url": "https://emart24.co.kr/event/8722",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -141,7 +165,7 @@
   "period": "2026-12-01 ~ 2026-12-31",
   "image": "https://emart24.co.kr/image/MjgwOTAz",
   "url": "https://emart24.co.kr/event/8721",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -149,7 +173,7 @@
   "period": "2026-12-01 ~ 2026-12-31",
   "image": "https://emart24.co.kr/image/MjgxMzg3",
   "url": "https://emart24.co.kr/event/8705",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -157,7 +181,7 @@
   "period": "2026-12-02 ~ 2026-12-31",
   "image": "https://emart24.co.kr/image/MjgxMDAy",
   "url": "https://emart24.co.kr/event/8704",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트24",
@@ -165,7 +189,7 @@
   "period": "2026-12-03 ~ 2026-12-31",
   "image": "https://emart24.co.kr/image/MjgwOTQz",
   "url": "https://emart24.co.kr/event/8703",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트에브리데이",
@@ -173,7 +197,7 @@
   "period": "2026-12-24 ~ 2026-12-30",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=bKjFpmF2vyaVSccZdlrK",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트에브리데이",
@@ -181,7 +205,7 @@
   "period": "2026-12-17 ~ 2027-01-27",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=ahC3djYU3rX5fz65tPrP",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트에브리데이",
@@ -189,15 +213,7 @@
   "period": "2026-12-17 ~ 2026-12-31",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=Vj8FFjuNyAWKp19PCfZc",
-  "fetched_at": "2026-12-29 11:58"
- },
- {
-  "store": "이마트에브리데이",
-  "title": "전단기획전 단 5일간, 행사 상품 구매 시 포인트 추가 적립!",
-  "period": "2026-12-29 ~ 2026-12-29",
-  "image": null,
-  "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=VtW5JYj75h60RifTQen6",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트에브리데이",
@@ -205,7 +221,7 @@
   "period": "2026-12-24 ~ 2026-12-30",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=RSKf48RQ7eOmFtpUtDWf",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트에브리데이",
@@ -213,7 +229,7 @@
   "period": "2026-12-17 ~ 2026-12-30",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=SFwSStQwdmibCemFSzGi",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트에브리데이",
@@ -221,7 +237,7 @@
   "period": "2026-12-24 ~ 2026-12-30",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=f6tgk9bZzQUHMKnpO1Ht",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트에브리데이",
@@ -229,7 +245,7 @@
   "period": "2026-12-24 ~ 2026-12-30",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=YkaWbWwcAtXj5mbQpJKt",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트에브리데이",
@@ -237,7 +253,7 @@
   "period": "2026-12-24 ~ 2026-12-30",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=gzDELX5XbGvxP9A6Yurp",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트에브리데이",
@@ -245,7 +261,7 @@
   "period": "2026-12-24 ~ 2026-12-30",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=yzqSlrFLvjpE6Pr3ux49",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트에브리데이",
@@ -253,7 +269,7 @@
   "period": "2026-12-17 ~ 2026-12-30",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=BTnu4IjjcXCPNc0wyImC",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트에브리데이",
@@ -261,7 +277,7 @@
   "period": "2026-11-12 ~ 2026-12-31",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=UyO2529TnFE8P9auJjCk",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트에브리데이",
@@ -269,7 +285,7 @@
   "period": "2026-12-23 ~ 2026-12-30",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=uDuPOTFvt98chLlP9qF7",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  },
  {
   "store": "이마트에브리데이",
@@ -277,6 +293,6 @@
   "period": "2026-12-01 ~ 2026-12-31",
   "image": null,
   "url": "https://emile.emarteveryday.co.kr/exhibition/ExhibitionView?uid=kOqR7EI2fb6mPlImAzw8",
-  "fetched_at": "2026-12-29 11:58"
+  "fetched_at": "2026-12-30 01:16"
  }
 ]
